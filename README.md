@@ -1,6 +1,4 @@
 
-# sql-retail-analysis
-
 # SQL Retail Analysis
 
 Intermediate SQL queries on a retail sales dataset using PostgreSQL. 
